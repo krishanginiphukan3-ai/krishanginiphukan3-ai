@@ -262,7 +262,20 @@ C:\Claude Code\opportunity-os-client-acquisition-job-hunt\github-profile-krimile
 - Digital growth strategy.
 
 **Stack:** Shopify · Canva · Digital Marketing · Content Creation
+### 0X. 🎯 Opportunity OS — Job Hunt & Client Acquisition Platform
 
+**Building a centralized, AI-ready platform to discover, track and win jobs, freelance projects and agency clients in one workspace.**
+
+* Unified pipeline for job opportunities, freelance projects and client prospects.
+* Search, filtering and sorting by type, status, priority, location, remote preference and source.
+* Client prospect management with multiple contacts, consent tracking and sales stages.
+* Application and proposal tracking with status history.
+* Tasks, follow-ups and overdue reminders linked to opportunities and prospects.
+* Live dashboard with pipeline metrics and an automatic activity timeline.
+* Secure authentication with Row Level Security, so each user only sees their own data.
+* In progress: automated job discovery via n8n and official job APIs, AI-powered matching and WhatsApp/email alerts.
+
+**Stack:** Next.js · TypeScript · Supabase (PostgreSQL + Auth) · Tailwind CSS · shadcn/ui · n8n · Docker
 ---
 
 ## 💼 PROFESSIONAL EXPERIENCE
