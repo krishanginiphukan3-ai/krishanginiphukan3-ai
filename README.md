@@ -1,367 +1,373 @@
-Hi, I’m Krishangini Phukan
+<!-- ======================================================= -->
+<!--                 KRISHANGINI PHUKAN                      -->
+<!-- ======================================================= -->
 
-GTM Engineer | AI Automation Engineer | Digital Growth Specialist
+<div align="center">
 
-I build AI-powered systems that connect marketing, sales, data, and technology to create scalable growth engines.
+# 👋 Hi, I'm Krishangini Phukan
 
-I’m the founder of Krimilex.AI, where I work on GTM systems, AI-driven automation, lead generation, revenue operations, and digital growth solutions.
+### 🚀 GTM Engineer | AI Automation Engineer | Digital Growth Specialist
 
-My work sits at the intersection of Go-To-Market Engineering, AI Automation, Revenue Operations, and Growth Engineering.
+**I build AI-powered systems that connect marketing, sales, data, and technology to engineer business growth.**
 
-⸻
+<br/>
 
-About Me
+<a href="https://www.krimilex.com/">
+  <img src="https://img.shields.io/badge/Founder-Krimilex.AI-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/krishanginiphukan/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/krishanginiphukan3-ai">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-* Founder of Krimilex.AI, an AI automation and digital growth agency.
-* Focused on building AI-powered GTM systems and revenue workflows.
-* Experienced in performance marketing, digital growth, campaign analytics, and lead generation.
-* Building AI-powered outbound prospecting and lead management systems.
-* Designing automated workflows for lead capture, qualification, scoring, nurturing, and CRM management.
-* Working with APIs, webhooks, LLM integrations, databases, and workflow orchestration.
-* Interested in Product-Led Growth (PLG), B2B SaaS, AI agents, and scalable revenue systems.
-* Experienced in website development, marketing analytics, content strategy, and brand positioning.
+<br/><br/>
 
-What I Do
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:7C3AED&height=3&section=header" width="100%" />
 
-1. Go-To-Market Engineering & Revenue Operations
+</div>
 
-* GTM Strategy and Execution
-* GTM Systems Design
-* Outbound and Inbound GTM Workflows
-* B2B Lead Generation and Prospecting
-* Lead Qualification and Scoring
-* Sales Pipeline Automation
-* CRM Architecture and Automation
-* Revenue Operations
-* Sales Funnel Optimization
-* Growth Loops and PLG Concepts
+## 🧑‍💻 ABOUT ME
 
-2. AI Automation & Intelligent Systems
+I'm a founder, GTM engineer, and AI automation specialist passionate about building intelligent business systems.
 
-* AI Agent Development and Integration
-* LLM API Integration
-* AI-Powered Lead Qualification
-* AI Sales Assistants
-* Workflow Automation
-* Multi-step Automation Systems
-* RAG Concepts and AI Knowledge Systems
-* Webhook and API Integrations
-* WhatsApp Automation
-* Recruitment and Candidate Screening Workflows
+As the founder of **[Krimilex.AI](https://www.krimilex.com/)**, I work at the intersection of:
 
-3. Growth Engineering & Digital Marketing
+- 🎯 **GTM Engineering** — Designing scalable go-to-market systems and revenue workflows.
+- 🤖 **AI Automation** — Building AI-powered agents, intelligent workflows, and business automations.
+- 📈 **Growth Engineering** — Connecting acquisition, conversion, analytics, and growth strategies.
+- 🔗 **Revenue Operations** — Integrating CRM, sales pipelines, prospecting, and automation.
+- 💻 **Solutions Engineering** — Translating business requirements into technical solutions and working prototypes.
+- 📊 **Performance Marketing** — Building measurable digital acquisition and performance strategies.
 
-* Growth Marketing and Growth Hacking
-* Performance Marketing
-* Meta Ads and Google Ads
-* SEO and Conversion Rate Optimization
-* Landing Page Development
-* Digital Acquisition Strategy
-* Marketing Funnel Optimization
-* Product-Led Growth Concepts
-* Content Strategy and Brand Positioning
-* Campaign Tracking and Attribution
+My approach is simple:
 
-4. Solutions Engineering & Technical GTM
-
-* Technical Discovery and Requirements Analysis
-* Solution Design and Workflow Architecture
-* API Integration and Testing
-* Proof of Concept (POC) Development
-* Technical Documentation
-* Business Process Automation
-* Solution Proposals and Use-Case Design
-* Demo and Prototype Development
-
-5. Data, Analytics & Marketing Operations
-
-* SQL and Database Management
-* Marketing Analytics
-* Performance Reporting
-* Funnel and Campaign Analysis
-* Conversion Tracking
-* Marketing Attribution
-* Dashboard Development
-* KPI Monitoring and Reporting
-
-⸻
-
-Technical Skills & Tools
-
-AI, LLMs & Automation
-
-* n8n
-* Make.com
-* OpenAI API
-* Anthropic Claude API
-* Google Gemini
-* Ollama
-* LangChain
-* AI Agents
-* LLM Integrations
-* RAG Systems
-
-GTM, Sales & CRM
-
-* Apollo.io
-* Clay
-* HubSpot
-* Lead Generation
-* Outbound Prospecting
-* CRM Automation
-* Sales Pipeline Management
-* Lead Enrichment and Qualification
-
-Programming & Web Development
-
-* Python (Fundamentals)
-* JavaScript / TypeScript
-* React
-* Next.js
-* HTML / CSS
-* REST APIs
-* Webhooks
-* Node.js
-
-Databases & Backend
-
-* Supabase
-* PostgreSQL
-* SQL
-* Pinecone
-* Database Design
-* Data Integration
-
-Data Analytics & Tracking
-
-* Power BI
-* Looker Studio
-* Google Analytics 4 (GA4)
-* Google Tag Manager
-* Meta Pixel
-* Marketing Attribution
-* Google Sheets
-
-Marketing & Growth Platforms
-
-* Meta Ads Manager
-* Google Ads
-* Google Search Console
-* Shopify
-* Framer
-* SEO Tools
-
-Development & Infrastructure
-
-* Git
-* GitHub
-* VS Code
-* Docker
-* Vercel
-* Cloudflare
-* Canva
-
-⸻
-
-Featured Projects
-
-1. AI-Powered Outbound GTM Engine
-
-Project: Krimilex.AI
-
-Building an AI-powered outbound prospecting and GTM system for my own agency.
-
-Key focus areas:
-
-* B2B prospecting and lead generation.
-* Lead enrichment and qualification.
-* AI-powered personalization.
-* Automated outbound workflows.
-* CRM and pipeline management.
-* Revenue workflow automation.
-
-Technologies: Next.js, TypeScript, Supabase, PostgreSQL, n8n, OpenAI, Anthropic, Apollo.
-
-2. AI Lead Capture & Qualification System
-
-Designing an automated lead management system for real estate and business lead-generation workflows.
-
-Key capabilities:
-
-* Automated lead capture.
-* AI-powered lead qualification.
-* Lead scoring and categorization.
-* Database integration.
-* CRM synchronization.
-* Sales-team notifications and handoffs.
-
-Technologies: n8n, Supabase, PostgreSQL, APIs, LLMs.
-
-3. AI Lead Nurturing & Follow-Up System
-
-Designing automated workflows to improve lead engagement and follow-up consistency.
-
-Key capabilities:
-
-* Automated follow-up workflows.
-* Lead status management.
-* CRM activity tracking.
-* AI-assisted communication.
-* Sales pipeline updates.
-
-Technologies: n8n, Supabase, APIs, AI integrations.
-
-4. HR Recruitment Automation System
-
-Designed an AI-assisted recruitment workflow concept for automating initial candidate screening.
-
-Key capabilities:
-
-* Candidate application intake.
-* Resume parsing and qualification.
-* Candidate scoring.
-* AI-assisted screening.
-* HR notifications.
-* Interview scheduling workflow concepts.
-
-Technologies: n8n, AI/LLM integrations, APIs, Tally, Google Sheets.
-
-5. Digital Growth & Performance Marketing
-
-Worked on digital growth and performance marketing projects for businesses, including Saptak Exterio.
-
-Key focus areas:
-
-* Meta Ads campaign management.
-* Google Ads and digital acquisition.
-* Lead generation.
-* Campaign performance analysis.
-* Conversion tracking.
-* Landing page strategy.
-* Reporting and analytics.
-
-Technologies: Meta Ads, Google Ads, GA4, GTM, Looker Studio.
-
-6. E-commerce & Brand Growth – Krimilo Fashion
-
-Entrepreneurial experience building an affordable women’s fashion brand.
-
-Key focus areas:
-
-* E-commerce operations.
-* Shopify store management.
-* Brand positioning.
-* Social media marketing.
-* Content creation.
-* Digital growth strategy.
-
-Technologies: Shopify, Canva, Digital Marketing, Content Creation.
-
-⸻
-
-Professional Experience
-
-Founder & GTM / AI Automation Specialist — Krimilex.AI
-
-2025 – Present
-
-* Building AI-powered GTM and outbound systems.
-* Designing lead generation and qualification workflows.
-* Developing automation solutions for business operations.
-* Managing digital growth and performance marketing projects.
-* Working on CRM integrations, analytics, and revenue workflows.
-
-Founder — Krimilo Fashion
-
-* Built and managed an e-commerce fashion brand.
-* Worked on Shopify, branding, marketing, and content creation.
-* Managed digital brand growth initiatives.
-
-Digital Growth & Performance Marketing Projects
-
-* Campaign planning and execution.
-* Lead generation and conversion optimization.
-* Marketing analytics and reporting.
-* Content creation and brand positioning.
-
-⸻
-
-Currently Learning & Building
-
-* Advanced GTM Engineering.
-* AI Agents and Multi-Agent Workflows.
-* AI-Powered Outbound Automation.
-* Python and API Integrations.
-* Revenue Operations and CRM Architecture.
-* Product-Led Growth (PLG).
-* SaaS Growth Systems.
-* Solutions Engineering.
-* AI-powered business process automation.
-
-⸻
-
-Education
-
-Bachelor of Business Administration (BBA)
-Tourism and Travel Management
-Indira Gandhi National Tribal University (IGNTU)
-CGPA: 8.07
-
-⸻
-
-Professional Interests
-
-I’m particularly interested in opportunities involving:
-
-* GTM Engineering
-* Growth Engineering
-* AI Automation Engineering
-* Revenue Operations
-* Marketing Operations
-* Solutions Engineering
-* Technical Presales
-* AI / SaaS Business Automation
-* Growth Strategy and Product-Led Growth
-
-Open to remote and international opportunities.
-
-⸻
-
-Let’s Connect
-
-* LinkedIn: https://www.linkedin.com/in/krishanginiphukan/
-* Portfolio: https://krishangini-phukan.pages.dev/
-* Agency: https://www.krimilex.com/
-* GitHub: https://github.com/krishanginiphukan3-ai
-
-⸻
-
-Building smarter systems. Automating growth. Engineering revenue.
-
-## 🤝 Let's Connect
-
-- LinkedIn: https://www.linkedin.com/in/krishanginiphukan/
-- Portfolio: https://krishangini-phukan.pages.dev/
-- Agency: https://www.krimilex.com/
+> **Don't just automate tasks. Build systems that make businesses grow.**
 
 ---
 
-<p align="center">
-  Building smarter systems. Automating growth. 🚀
+## ⚡ WHAT I DO
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 GTM ENGINEERING
+
+- GTM Strategy & Execution
+- B2B Prospecting
+- Outbound & Inbound GTM
+- Lead Generation & Qualification
+- Sales Pipeline Automation
+- Revenue Operations
+- CRM Architecture
+- GTM Systems Design
+- Growth Loops & PLG Concepts
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & AUTOMATION
+
+- AI Agent Development
+- LLM Integrations
+- AI-Powered Lead Qualification
+- Workflow Automation
+- Multi-Step Automation
+- RAG Systems
+- API & Webhook Integrations
+- WhatsApp Automation
+- Business Process Automation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 GROWTH ENGINEERING
+
+- Growth Marketing
+- Performance Marketing
+- Product-Led Growth Concepts
+- Meta & Google Ads
+- SEO & CRO
+- Digital Acquisition
+- Marketing Analytics
+- Conversion Tracking
+- Content & Brand Strategy
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ SOLUTIONS ENGINEERING
+
+- Technical Discovery
+- Solution Architecture
+- API Integration
+- Proof of Concepts (POCs)
+- Demo Development
+- Workflow Architecture
+- Technical Documentation
+- Business Process Analysis
+- Solution Design
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 TECH STACK & TECHNOLOGIES
+
+### 🤖 AI, LLMs & AUTOMATION
+
+<p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Make.com-6D4AFF?style=for-the-badge&logo=make&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 </p>
 
+### 🎯 GTM, SALES & CRM
 
-<!--
-**krishanginiphukan3-ai/krishanginiphukan3-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+<img src="https://img.shields.io/badge/Apollo.io-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Clay-6C47FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+</p>
 
-Here are some ideas to get you started:
+### 💻 PROGRAMMING & WEB DEVELOPMENT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+### 🗄️ DATABASES & BACKEND
+
+<p>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Webhooks-7952B3?style=for-the-badge"/>
+</p>
+
+### 📊 DATA, ANALYTICS & TRACKING
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white"/>
+<img src="https://img.shields.io/badge/Meta_Pixel-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
+</p>
+
+### 📣 DIGITAL MARKETING & GROWTH
+
+<p>
+<img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white"/>
+<img src="https://img.shields.io/badge/SEO-34A853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
+</p>
+
+### ⚙️ DEVELOPMENT & INFRASTRUCTURE
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 01. 🤖 AI-Powered Outbound GTM Engine
+
+**Building an AI-powered outbound prospecting and GTM system for Krimilex.AI.**
+
+- B2B prospecting and lead generation.
+- Lead enrichment and qualification.
+- AI-assisted personalization.
+- Automated outbound workflows.
+- CRM and sales pipeline management.
+- Revenue workflow automation.
+
+**Stack:** Next.js · TypeScript · Supabase · PostgreSQL · n8n · OpenAI · Anthropic · Apollo
+
+### 02. 🎯 AI Lead Capture & Qualification System
+
+**Automating lead collection, qualification, scoring, and sales-team handoffs.**
+
+- Automated lead capture.
+- AI-powered qualification.
+- Lead scoring and categorization.
+- Database integration.
+- CRM synchronization.
+- Sales notifications and handoffs.
+
+**Stack:** n8n · Supabase · PostgreSQL · REST APIs · LLMs
+
+### 03. 🔄 AI Lead Nurturing & Follow-Up System
+
+**Designing automated workflows to improve lead engagement and follow-up consistency.**
+
+- Automated follow-up sequences.
+- Lead status management.
+- CRM activity tracking.
+- AI-assisted communication.
+- Sales pipeline updates.
+
+**Stack:** n8n · Supabase · APIs · AI Integrations
+
+### 04. 👥 AI Recruitment Automation System
+
+**Designing an AI-assisted recruitment workflow for candidate intake and initial screening.**
+
+- Candidate application intake.
+- Resume parsing and qualification.
+- Candidate scoring.
+- AI-assisted screening workflows.
+- HR notifications.
+- Interview scheduling workflow concepts.
+
+**Stack:** n8n · LLM Integrations · Tally · Google Sheets · APIs
+
+### 05. 📈 Digital Growth & Performance Marketing
+
+**Building measurable digital acquisition and growth strategies for businesses.**
+
+- Meta Ads campaign management.
+- Google Ads.
+- Lead generation.
+- Campaign performance analysis.
+- Conversion tracking.
+- Marketing reporting and analytics.
+
+**Stack:** Meta Ads · Google Ads · GA4 · GTM · Looker Studio
+
+### 06. 🛍️ E-commerce & Brand Growth — Krimilo Fashion
+
+**Entrepreneurial experience building and managing a women's fashion brand.**
+
+- E-commerce operations.
+- Shopify store management.
+- Brand positioning.
+- Social media marketing.
+- Content creation.
+- Digital growth strategy.
+
+**Stack:** Shopify · Canva · Digital Marketing · Content Creation
+
+---
+
+## 💼 PROFESSIONAL EXPERIENCE
+
+| Role | Organization | Focus |
+|---|---|---|
+| Founder & GTM / AI Automation Specialist | Krimilex.AI | GTM Systems, AI Automation, Growth |
+| Founder | Krimilo Fashion | E-commerce, Branding, Digital Growth |
+| Digital Growth & Performance Marketing | Client Projects | Paid Acquisition, Analytics, Lead Generation |
+
+---
+
+## 📚 CURRENTLY LEARNING & BUILDING
+
+- 🧠 Advanced GTM Engineering
+- 🤖 AI Agents & Multi-Agent Workflows
+- 🔗 Advanced API Integrations
+- 🐍 Python Development
+- 📊 Revenue Operations & CRM Architecture
+- 🚀 Product-Led Growth (PLG)
+- ☁️ SaaS Infrastructure & Cloud Services
+- 🛠️ Solutions Engineering
+- 📈 Growth Systems & Experimentation
+
+---
+
+## 🎓 EDUCATION
+
+**Bachelor of Business Administration (BBA)**
+
+Tourism and Travel Management  
+Indira Gandhi National Tribal University (IGNTU)
+
+CGPA: 8.07
+
+---
+
+## 🌍 PROFESSIONAL INTERESTS
+
+I'm interested in working with teams building:
+
+- AI-powered SaaS products.
+- Revenue and GTM infrastructure.
+- Intelligent automation systems.
+- B2B growth engines.
+- AI-driven sales and marketing platforms.
+- Scalable business workflows.
+
+**Interested in:** GTM Engineering · Growth Engineering · AI Automation · Revenue Operations · Solutions Engineering · Marketing Operations.
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=krishanginiphukan3-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishanginiphukan3-ai&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=krishanginiphukan3-ai&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/krishanginiphukan/">
+<img src="https://img.shields.io/badge/LinkedIn-Krishangini_Phukan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://krishangini-phukan.pages.dev/">
+<img src="https://img.shields.io/badge/Personal_Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://www.krimilex.com/">
+<img src="https://img.shields.io/badge/Krimilex.AI-Agency-111827?style=for-the-badge&logo=rocket&logoColor=white"/>
+</a>
+
+<a href="https://github.com/krishanginiphukan3-ai">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:7C3AED&height=120&section=footer&text=Building%20Smarter%20Systems.%20Automating%20Growth.&fontSize=20&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+</div>
+
