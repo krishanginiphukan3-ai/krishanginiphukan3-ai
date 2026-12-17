@@ -68,23 +68,7 @@ My approach is simple:
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI & AUTOMATION
-
-- AI Agent Development
-- LLM Integrations
-- AI-Powered Lead Qualification
-- Workflow Automation
-- Multi-Step Automation
-- RAG Systems
-- API & Webhook Integrations
-- WhatsApp Automation
-- Business Process Automation
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
+C:\Claude Code\opportunity-os-client-acquisition-job-hunt\github-profile-krimilex-gtm-os.md
 ### 📈 GROWTH ENGINEERING
 
 - Growth Marketing
