@@ -28,6 +28,7 @@
 
 **GTM & Digital Growth**
 - Lead generation and qualification
+- Apollo , Clay , Hubspot
 - CRM automation and sales workflows
 - Meta Ads, Google Ads, SEO
 
@@ -52,9 +53,9 @@ Building digital growth strategies, campaign tracking, and performance reporting
 
 ## 🤝 Let's Connect
 
-- LinkedIn: Add your LinkedIn profile URL
-- Portfolio: Add your portfolio URL
-- Agency: Krimilex.AI
+- LinkedIn: https://www.linkedin.com/in/krishanginiphukan/
+- Portfolio: https://krishangini-phukan.pages.dev/
+- Agency: https://www.krimilex.com/
 
 ---
 
