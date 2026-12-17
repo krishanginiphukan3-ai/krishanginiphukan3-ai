@@ -184,19 +184,21 @@ C:\Claude Code\opportunity-os-client-acquisition-job-hunt\github-profile-krimile
 
 ## 🚀 FEATURED PROJECTS
 
-### 01. 🤖 AI-Powered Outbound GTM Engine
+### 01. 🤖 Krimilex GTM OS: AI-Powered Go-To-Market Operating System
 
-**Building an AI-powered outbound prospecting and GTM system for Krimilex.AI.**
+**A full-stack GTM platform I designed and built for Krimilex.AI, taking an agency from target market to closed deal in one place.**
 
-- B2B prospecting and lead generation.
-- Lead enrichment and qualification.
-- AI-assisted personalization.
-- Automated outbound workflows.
-- CRM and sales pipeline management.
-- Revenue workflow automation.
+- **ICP builder and target accounts.** Define ideal customer profiles and track coverage across industries, company sizes and regions.
+- **Prospect and company management.** Smart CSV import that auto-maps Apollo, Sales Navigator and HubSpot exports, plus duplicate detection and buying-signal tracking.
+- **AI research and qualification.** A local LLM (Ollama) reads company websites, fills in missing fields with sources and scores ICP fit.
+- **Explainable lead scoring.** A 0–100 score with per-factor reasoning, manual overrides with an audit trail, and versioned scoring models.
+- **Outreach with human approval.** Campaigns, multi-step sequences, AI-personalised drafts and an approval queue, plus a suppression list, unsubscribe links, daily send limits and a test mode.
+- **CRM and pipeline.** Drag-and-drop deal stages, tasks, meetings, an activity timeline and AI next-best-action recommendations.
+- **Workflow automation.** 8 n8n workflows (prospect intake, hourly AI qualification, CRM sync, approved sending, follow-ups, reply capture and activity logging) connected through an HMAC-signed API.
+- **Analytics and agency HQ.** Funnel, revenue and campaign metrics computed from real data only, plus an AI-written daily summary.
+- **Multi-tenant security.** Supabase Row-Level Security on every table, team roles and invitations, separate production and demo workspaces, an audit log and rate limiting.
 
-**Stack:** Next.js · TypeScript · Supabase · PostgreSQL · n8n · OpenAI · Anthropic · Apollo
-
+**Stack:** Next.js 16 · TypeScript · Supabase · PostgreSQL · Tailwind CSS · shadcn/ui · n8n · Ollama (local LLM) · Resend · Docker
 ### 02. 🎯 AI Lead Capture & Qualification System
 
 **Automating lead collection, qualification, scoring, and sales-team handoffs.**
